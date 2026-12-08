@@ -7,7 +7,7 @@
 - 🎓 B.Tech, Electronics and Communication Engineering, Amrita School of Engineering, Bengaluru (2022–2026)
 - 🔎 Open to **remote AI engineering roles** and **freelance builds**
 
-[Website](https://www.techtyphoon.me) · [Google Scholar](https://scholar.google.com/citations?user=0Jo8HcUAAAAJ) · [IEEE Xplore](https://ieeexplore.ieee.org/author/557699179520819) · [LinkedIn](https://www.linkedin.com/in/s-mahendra-reddy/) · [X](https://x.com/TechTyph00n) · hello@techtyphoon.me
+[Website](https://www.techtyphoon.me) · [Google Scholar](https://scholar.google.com/citations?user=0Jo8HcUAAAAJ) · [IEEE Xplore](https://ieeexplore.ieee.org/author/557699179520819) · [ORCID](https://orcid.org/0009-0006-3596-4688) · [LinkedIn](https://www.linkedin.com/in/s-mahendra-reddy/) · [X](https://x.com/TechTyph00n) · hello@techtyphoon.me
 
 ## Things I built
 
