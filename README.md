@@ -17,7 +17,6 @@
 | [BharatIntel](https://github.com/TechTyphoon/BharatIntel) | AI pipeline that reads news sources, drops duplicates, ranks what matters and writes a daily briefing PDF on its own. | Python · LLMs · Embeddings · React |
 | [Finance Backend](https://github.com/TechTyphoon/finance-backend) | Financial records API with role-based access, dashboard analytics and audit logging. | Java · Spring Boot · PostgreSQL · Docker |
 | [Carousel Studio](https://github.com/TechTyphoon/carousel-studio) ([live](https://carousel-studio-taupe.vercel.app)) | Turns one sentence into a ready-to-post social media carousel. | Next.js · React · TypeScript · AI |
-| [Ship detection](https://github.com/TechTyphoon/DIOR-Ship-Detection-YOLO-Comparison) | YOLOv8 model that detects ships in DIOR satellite imagery, with evaluation charts and a report. | Python · PyTorch · YOLOv8 |
 
 ## Research
 
@@ -35,6 +34,7 @@
 - **Data:** PostgreSQL, Redis, Celery
 - **AI:** LLM pipelines, embeddings, model evaluation, PyTorch, YOLO, ML Kit
 - **Shipping:** Docker, CI/CD, Vercel, testing
+- **How I build:** with AI coding tools like Claude Code, and I review, test and stand behind everything I ship
 
 ---
 
